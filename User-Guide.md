@@ -6,6 +6,8 @@ Collate does all that and more! It is a simple tool that will scan a directory t
 This guide will illustrate how to use Collate effectively.
 
 # Getting Started
+<img src="https://github.com/collate/collate/wiki/images/add-author-tags.png" width="50%" align="left" style="padding: 20px;">
+
 The first thing that you need to do before you can collate any source code is to demarcate the lines that you wrote.
 
 Using the `@@author` tag, you can specify the lines of code that you have written. Lines between your author tag and the next author tag will be marked as yours. Your name can include letters and numbers.
@@ -15,6 +17,7 @@ You can also enter an author tag without a name to explicitly tell Collate that 
 > This also makes it easier for other authors to mark that area of code as theirs.
 
 You can include any type of file, as long as the `@@author` tag is present.
+<br clear="all">
 
 # Using Collate
 ## Launch
