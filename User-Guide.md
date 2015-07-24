@@ -6,8 +6,6 @@ Collate does all that and more! It is a simple tool that will scan a directory t
 This guide will illustrate how to use Collate effectively.
 
 # Getting Started
-<img src="https://github.com/collate/collate/wiki/images/add-author-tags.png" width="50%" align="left" style="padding: 20px;">
-
 The first thing that you need to do before you can collate any source code is to demarcate the lines that you wrote.
 
 Using the `@@author` tag, you can specify the lines of code that you have written. Lines between your author tag and the next author tag will be marked as yours. Your name can include letters and numbers.
@@ -17,7 +15,8 @@ You can also enter an author tag without a name to explicitly tell Collate that 
 > This also makes it easier for other authors to mark that area of code as theirs.
 
 You can include any type of file, as long as the `@@author` tag is present.
-<br clear="all">
+
+![author tags](https://github.com/collate/collate/wiki/images/add-author-tags.png)
 
 # Using Collate
 ## Launch
@@ -32,7 +31,11 @@ So you have marked the areas of code that you wrote. To collate them, simply ent
 
 > The `from` option tells Collate where to look for your source files.
 
+![collate all subfolders](https://github.com/collate/collate/wiki/images/collate-all-subfolders.gif)
+
 If your directory includes whitespaces, you will need to surround the directory with double inverted commas.
+
+![collate dir with whitespace](https://github.com/collate/collate/wiki/images/collate-dir-with-whitespace.gif)
 
 #### Only the specified folder
 If you would like to collate files only from the specified folder, and not files from subfolders, you can add the `only` option.
@@ -40,6 +43,8 @@ If you would like to collate files only from the specified folder, and not files
 `collate from <DIR> only` or `collate only from <DIR>`
 
 > Collate allows for flexible input options. You need not worry about the position of these options, just remember to start each command with the `collate` keyword.
+
+![collate only specified folder](https://github.com/collate/collate/wiki/images/collate-only-folder.gif)
 
 #### Only certain types of files
 Collate scans the folder you specified for all types of file. What if you want to collate only `java` files? Well, you can use the `include` option.
@@ -50,6 +55,8 @@ You can include multiple filetypes by separating them with commas.
 
 `collate from <DIR> include java, css, fxml`
 
+![collate only certain filetypes](https://github.com/collate/collate/wiki/images/collate-only-certain-filetypes.gif)
+
 ## View an author's statistics
 Viewing an author's contribution statistics can be done by entering the following command.
 
@@ -59,7 +66,11 @@ Viewing an author's contribution statistics can be done by entering the followin
 
 This view allows you to see the proportion and number of lines of code the author wrote for files he/she contributed to.
 
+![view author statistics](https://github.com/collate/collate/wiki/images/view-author-statistics.gif)
+
 ## Summary
 The summary view is the default screen that shows you the contributions of all authors. To access it, simply enter the following.
 
 `summary`
+
+![summary view](https://github.com/collate/collate/wiki/images/summary.gif)
